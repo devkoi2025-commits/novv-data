@@ -372,42 +372,6 @@
       "featured": false
     },
     {
-      "id": 95,
-      "name": "ドラえもんチャンネル 🟢 [JP]",
-      "logo": "https://image.p-c2-x.abema-tv.com/image/channels/doraemon/logo.png?height=48&quality=30&version=20200413&width=128",
-      "stream_url": "https://linear-abematv.akamaized.net/preview/channel/doraemon/playlist.m3u8",
-      "stream_type": "hls",
-      "category_id": 5,
-      "country": "Japan",
-      "description": "Doraemon is one of Japan's most beloved characters, created by Fujiko F. Fujio.\n\nThe robot cat from the 22nd century helps hapless schoolboy Nobita with amazing gadgets from his four-dimensional pocket.\n\nEvery episode mixes invention, mischief and a gentle lesson, making it perfect for children and learners of Japanese.",
-      "live": true,
-      "featured": false
-    },
-    {
-      "id": 96,
-      "name": "アニメ ポケットモンスターチャンネル1 🟢 [JP]",
-      "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/abema/pokemon-1.png",
-      "stream_url": "https://linear-abematv.akamaized.net/preview/channel/pokemon-1/playlist.m3u8",
-      "stream_type": "hls",
-      "category_id": 5,
-      "country": "Japan",
-      "description": "Pokemon Channel 1 is dedicated to the animated adventures that conquered the world.\n\nThe series is best known for Ash, called Satoshi in Japan, and his partner Pikachu, who travel far and wide to become the very best.\n\nExciting battles and touching friendships make it a hit with children and nostalgic adults alike.",
-      "live": true,
-      "featured": false
-    },
-    {
-      "id": 97,
-      "name": "アニメ ポケットモンスターチャンネル2 🟢 [JP]",
-      "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/abema/pokemon-2.png",
-      "stream_url": "https://linear-abematv.akamaized.net/preview/channel/pokemon-2/playlist.m3u8",
-      "stream_type": "hls",
-      "category_id": 5,
-      "country": "Japan",
-      "description": "Pokemon Channel 2 brings even more episodes from this long-running anime.\n\nDifferent regions, companions and creatures have starred over the years, so there is always another corner of the world to visit.\n\nSwitch between the two channels to track down your favourite Pokemon.",
-      "live": true,
-      "featured": false
-    },
-    {
       "id": 98,
       "name": "名探偵コナンチャンネル 🟢 [JP]",
       "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/abema/conan.png",
@@ -416,18 +380,6 @@
       "category_id": 5,
       "country": "Japan",
       "description": "Detective Conan, also known as Case Closed, is based on the best-selling manga by Gosho Aoyama.\n\nTeenage sleuth Shinichi Kudo is shrunk to a child's body and solves crimes under the name Conan Edogawa.\n\nClever puzzles, a sinister organisation and a slow-burning romance will keep you guessing.",
-      "live": true,
-      "featured": false
-    },
-    {
-      "id": 99,
-      "name": "ONE PIECEチャンネル 🟢 [JP]",
-      "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/abema/onepiece.png",
-      "stream_url": "https://linear-abematv.akamaized.net/preview/channel/onepiece/playlist.m3u8",
-      "stream_type": "hls",
-      "category_id": 5,
-      "country": "Japan",
-      "description": "Set sail with ONE PIECE, the legendary pirate anime based on Eiichiro Oda's manga.\n\nRubber-bodied Monkey D. Luffy and his Straw Hat crew cross dangerous seas in search of the ultimate treasure.\n\nFew series combine comedy, tears and thrilling battles on such an enormous scale.",
       "live": true,
       "featured": false
     },

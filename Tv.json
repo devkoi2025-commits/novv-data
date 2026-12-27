@@ -372,42 +372,6 @@
       "featured": false
     },
     {
-      "id": 95,
-      "name": "ドラえもんチャンネル 🟢 [JP]",
-      "logo": "https://image.p-c2-x.abema-tv.com/image/channels/doraemon/logo.png?height=48&quality=30&version=20200413&width=128",
-      "stream_url": "https://linear-abematv.akamaized.net/preview/channel/doraemon/playlist.m3u8",
-      "stream_type": "hls",
-      "category_id": 5,
-      "country": "Japan",
-      "description": "ドラえもんチャンネルは、藤子・F・不二雄さんが生んだ国民的アニメ『ドラえもん』を届けるチャンネルです。\n\n22世紀からやってきたネコ型ロボットのドラえもんが、四次元ポケットから取り出すひみつ道具で、のび太くんを助けます。\n\nしずかちゃん、ジャイアン、スネ夫との友情や、道具の使いすぎで起こる思わぬ騒動には、笑いと学びが詰まっています。\n\n世代を超えて語り合える、日本を代表する作品です。ご家族そろってお楽しみください。",
-      "live": true,
-      "featured": false
-    },
-    {
-      "id": 96,
-      "name": "アニメ ポケットモンスターチャンネル1 🟢 [JP]",
-      "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/abema/pokemon-1.png",
-      "stream_url": "https://linear-abematv.akamaized.net/preview/channel/pokemon-1/playlist.m3u8",
-      "stream_type": "hls",
-      "category_id": 5,
-      "country": "Japan",
-      "description": "アニメ ポケットモンスターチャンネル1は、世界中で親しまれるアニメ『ポケットモンスター』シリーズを届けるチャンネルです。\n\nポケモンマスターを目指すサトシと相棒のピカチュウが、各地を旅しながら仲間やライバルと出会い、成長していく物語が広く知られています。\n\n手に汗握るポケモンバトルと、心温まる出会いや別れ。おなじみのロケット団の登場も楽しみのひとつです。\n\n初めて見るお子さまにも、昔から見てきた大人の方にもおすすめのチャンネルです。",
-      "live": true,
-      "featured": false
-    },
-    {
-      "id": 97,
-      "name": "アニメ ポケットモンスターチャンネル2 🟢 [JP]",
-      "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/abema/pokemon-2.png",
-      "stream_url": "https://linear-abematv.akamaized.net/preview/channel/pokemon-2/playlist.m3u8",
-      "stream_type": "hls",
-      "category_id": 5,
-      "country": "Japan",
-      "description": "アニメ ポケットモンスターチャンネル2は、ポケモンのアニメを届けるもう一つの専門チャンネルです。\n\n長い歴史を持つシリーズだからこそ、舞台となる地方や登場するポケモン、旅の仲間もさまざま。時代ごとの違いを楽しめます。\n\nチャンネル1とは別のエピソードに出会えるので、好きな地方や思い出の回を探す楽しみもあります。\n\nお気に入りのポケモンの活躍を見つけに、二つのチャンネルを行き来してみてください。",
-      "live": true,
-      "featured": false
-    },
-    {
       "id": 98,
       "name": "名探偵コナンチャンネル 🟢 [JP]",
       "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/abema/conan.png",
@@ -416,18 +380,6 @@
       "category_id": 5,
       "country": "Japan",
       "description": "名探偵コナンチャンネルは、青山剛昌さん原作の大人気推理アニメ『名探偵コナン』を届けるチャンネルです。\n\n謎の組織の薬によって体が小さくなった高校生探偵・工藤新一が、江戸川コナンと名乗り、数々の難事件を解き明かします。\n\n密室やアリバイ崩しといった本格的な謎解きに加え、黒ずくめの組織との対決や、蘭との恋模様も見逃せません。\n\n犯人を推理しながら見るもよし、物語の核心を追うもよし。何度でも楽しめるチャンネルです。",
-      "live": true,
-      "featured": false
-    },
-    {
-      "id": 99,
-      "name": "ONE PIECEチャンネル 🟢 [JP]",
-      "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/abema/onepiece.png",
-      "stream_url": "https://linear-abematv.akamaized.net/preview/channel/onepiece/playlist.m3u8",
-      "stream_type": "hls",
-      "category_id": 5,
-      "country": "Japan",
-      "description": "ONE PIECEチャンネルは、尾田栄一郎さん原作の海洋冒険アニメ『ONE PIECE』を届けるチャンネルです。\n\nゴムの体を持つモンキー・D・ルフィが、海賊王を目指して仲間とともに大海原を進みます。目的は「ひとつなぎの大秘宝」です。\n\n島ごとに異なる文化や敵との出会い、仲間それぞれの過去と絆が、壮大なスケールで描かれます。\n\n笑いと涙、熱いバトルのすべてが詰まった大長編を、心ゆくまでお楽しみください。",
       "live": true,
       "featured": false
     },

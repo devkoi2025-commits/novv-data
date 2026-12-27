@@ -372,42 +372,6 @@
       "featured": false
     },
     {
-      "id": 95,
-      "name": "ドラえもんチャンネル 🟢 [JP]",
-      "logo": "https://image.p-c2-x.abema-tv.com/image/channels/doraemon/logo.png?height=48&quality=30&version=20200413&width=128",
-      "stream_url": "https://linear-abematv.akamaized.net/preview/channel/doraemon/playlist.m3u8",
-      "stream_type": "hls",
-      "category_id": 5,
-      "country": "Japan",
-      "description": "のび太くんとひみつ道具でおなじみ、『ドラえもん』の専門チャンネルです。\n\n夢のある発明と友情の物語は、小さなお子さまにも安心して見せられます。",
-      "live": true,
-      "featured": false
-    },
-    {
-      "id": 96,
-      "name": "アニメ ポケットモンスターチャンネル1 🟢 [JP]",
-      "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/abema/pokemon-1.png",
-      "stream_url": "https://linear-abematv.akamaized.net/preview/channel/pokemon-1/playlist.m3u8",
-      "stream_type": "hls",
-      "category_id": 5,
-      "country": "Japan",
-      "description": "『ポケットモンスター』のアニメを楽しめる1番目の専門チャンネルです。\n\nピカチュウたちと一緒に、バトルと冒険の旅へ出かけましょう。",
-      "live": true,
-      "featured": false
-    },
-    {
-      "id": 97,
-      "name": "アニメ ポケットモンスターチャンネル2 🟢 [JP]",
-      "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/abema/pokemon-2.png",
-      "stream_url": "https://linear-abematv.akamaized.net/preview/channel/pokemon-2/playlist.m3u8",
-      "stream_type": "hls",
-      "category_id": 5,
-      "country": "Japan",
-      "description": "ポケモンアニメの2番目の専門チャンネルです。チャンネル1とは違うエピソードが楽しめます。\n\n好きな地方やポケモンを探しながら見るのもおすすめです。",
-      "live": true,
-      "featured": false
-    },
-    {
       "id": 98,
       "name": "名探偵コナンチャンネル 🟢 [JP]",
       "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/abema/conan.png",
@@ -416,18 +380,6 @@
       "category_id": 5,
       "country": "Japan",
       "description": "「真実はいつもひとつ」。小さな名探偵が事件に挑む『名探偵コナン』の専門チャンネルです。\n\n本格的なトリックを一緒に推理しながら楽しめます。",
-      "live": true,
-      "featured": false
-    },
-    {
-      "id": 99,
-      "name": "ONE PIECEチャンネル 🟢 [JP]",
-      "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/abema/onepiece.png",
-      "stream_url": "https://linear-abematv.akamaized.net/preview/channel/onepiece/playlist.m3u8",
-      "stream_type": "hls",
-      "category_id": 5,
-      "country": "Japan",
-      "description": "海賊王を目指すルフィと麦わらの一味の冒険を描く『ONE PIECE』の専門チャンネルです。\n\n笑って泣ける大長編に、どこからでも乗り込めます。",
       "live": true,
       "featured": false
     },

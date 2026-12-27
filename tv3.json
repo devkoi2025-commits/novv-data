@@ -372,42 +372,6 @@
       "featured": false
     },
     {
-      "id": 127,
-      "name": "ドラえもんチャンネル 🟢 [JP]",
-      "logo": "https://image.p-c2-x.abema-tv.com/image/channels/doraemon/logo.png?height=48&quality=30&version=20200413&width=128",
-      "stream_url": "https://linear-abematv.akamaized.net/preview/channel/doraemon/playlist.m3u8",
-      "stream_type": "hls",
-      "category_id": 5,
-      "country": "Japan",
-      "description": "もしもあの道具があったら、何に使うだろう。大人になった今でも、ひみつ道具が出てくる瞬間には目が輝きます。\n\nお子さまと「どの道具がほしい？」と話しながら見る時間は、かけがえのない思い出になります。親子の会話を増やしたいご家庭にどうぞ。",
-      "live": true,
-      "featured": false
-    },
-    {
-      "id": 85,
-      "name": "アニメ ポケットモンスターチャンネル1 🟢 [JP]",
-      "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/abema/pokemon-1.png",
-      "stream_url": "https://linear-abematv.akamaized.net/preview/channel/pokemon-1/playlist.m3u8",
-      "stream_type": "hls",
-      "category_id": 5,
-      "country": "Japan",
-      "description": "「きみに決めた！」の声とともにボールが飛ぶと、子どものころのわくわくが一瞬で戻ってきます。ピカチュウの元気な姿にも癒やされます。\n\n初めてポケモンに触れるお子さまと一緒に見れば、名前を覚えるのもあっという間です。親子で好きな一匹を選んでみてください。",
-      "live": true,
-      "featured": false
-    },
-    {
-      "id": 86,
-      "name": "アニメ ポケットモンスターチャンネル2 🟢 [JP]",
-      "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/abema/pokemon-2.png",
-      "stream_url": "https://linear-abematv.akamaized.net/preview/channel/pokemon-2/playlist.m3u8",
-      "stream_type": "hls",
-      "category_id": 5,
-      "country": "Japan",
-      "description": "どの地方を旅していたころが一番好きですか。そんな質問で盛り上がれるほど、ポケモンの思い出は人それぞれです。\n\n懐かしい仲間との再会を楽しみに、気軽に開いてみてください。ゲームで遊ぶ合間に流しておくのもおすすめです。",
-      "live": true,
-      "featured": false
-    },
-    {
       "id": 87,
       "name": "名探偵コナンチャンネル 🟢 [JP]",
       "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/abema/conan.png",
@@ -416,18 +380,6 @@
       "category_id": 5,
       "country": "Japan",
       "description": "犯人はこの人に違いない。そう確信した直後に、見事に裏切られる悔しさと楽しさ。小さな手がかりを探すうちに、すっかり名探偵気分です。\n\n家族や友人と推理を競い合えば、いっそう盛り上がります。雨の日のおうち時間を、謎解きで過ごしてみませんか。",
-      "live": true,
-      "featured": false
-    },
-    {
-      "id": 88,
-      "name": "ONE PIECEチャンネル 🟢 [JP]",
-      "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/abema/onepiece.png",
-      "stream_url": "https://linear-abematv.akamaized.net/preview/channel/onepiece/playlist.m3u8",
-      "stream_type": "hls",
-      "category_id": 5,
-      "country": "Japan",
-      "description": "船が帆を広げ、仲間が笑う。それだけで、こちらまで冒険に出かけたくなります。強大な敵に立ち向かうルフィの背中に、勇気をもらえる作品です。\n\n長すぎて手が出せなかった方も、流れてきた一話から気軽に乗船してください。ハンカチを用意しておくと安心です。",
       "live": true,
       "featured": false
     },
