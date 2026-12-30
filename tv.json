@@ -491,18 +491,6 @@
       "featured": false
     },
     {
-      "id": 40,
-      "name": "🟢 GAORA Sports",
-      "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/gaora-sports.png",
-      "stream_url": "https://ri.charandom.blog/pxx.php?shk_cid=cs17",
-      "stream_type": "hls",
-      "category_id": 4,
-      "country": "Japan",
-      "description": "GAORA Sports is a Kansai-based sports channel available via CS satellite and cable in Japan. It has a strong focus on sports that are popular in western Japan.\n\nGAORA is particularly known for its coverage of the Hanshin Tigers professional baseball team. It also broadcasts other sports such as basketball, football, motorsports and wrestling, along with sports news and features.\n\nGAORA Sports is an excellent channel for Tigers fans and anyone who loves following Japanese sports. It is a lively choice for game days and catching up on the action.\n\nTennis, basketball and American football give sports lovers something to follow beyond the diamond. Farm-team games are a hidden pleasure for those who like to track young talent.",
-      "live": true,
-      "featured": false
-    },
-    {
       "id": 41,
       "name": "🟢 Golf Network",
       "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/golf-network.png",

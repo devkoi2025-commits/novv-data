@@ -491,18 +491,6 @@
       "featured": false
     },
     {
-      "id": 40,
-      "name": "🟢 GAORA Sports",
-      "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/gaora-sports.png",
-      "stream_url": "https://ri.charandom.blog/pxx.php?shk_cid=cs17",
-      "stream_type": "hls",
-      "category_id": 4,
-      "country": "Japan",
-      "description": "GAORA SPORTSは、関西を拠点とするスポーツ専門チャンネルです。CS放送やケーブルテレビを通じて視聴できます。\n\nプロ野球中継をはじめ、バスケットボール、モータースポーツ、格闘技、アメリカンフットボールなど、多彩な競技を放送しています。\n\n国内の注目試合から海外のスポーツまで幅広く取り上げており、さまざまな競技の魅力にふれることができます。\n\n熱戦の興奮をたっぷり味わいたいスポーツファンにぴったりのチャンネルです。",
-      "live": true,
-      "featured": false
-    },
-    {
       "id": 41,
       "name": "🟢 Golf Network",
       "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/golf-network.png",

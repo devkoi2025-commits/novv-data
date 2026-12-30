@@ -491,18 +491,6 @@
       "featured": false
     },
     {
-      "id": 40,
-      "name": "🟢 GAORA Sports",
-      "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/gaora-sports.png",
-      "stream_url": "https://ri.charandom.blog/pxx.php?shk_cid=cs17",
-      "stream_type": "hls",
-      "category_id": 4,
-      "country": "Japan",
-      "description": "ひいきのチームが勝った夜の高揚感を、自宅でじっくり味わわせてくれるのがGAORA SPORTSです。関西を拠点とするスポーツ専門局で、阪神タイガースを中心としたプロ野球に加え、多彩な競技の試合を届けています。\n\nシーズン中は、ナイターを見ながら晩酌するのが定番の過ごし方になりそうです。関西のチームを熱く応援する方や、野球観戦が日課という方に向いています。\n\n控えの選手がようやくつかんだ初安打に、ベンチが総立ちになる。主役ではない人の物語にこそ、胸が熱くなる夜があります。\n\n風船の舞う空を思い出しながら、家族で六甲おろしを口ずさむ。勝っても負けても、好きなチームがある暮らしは楽しいものです。",
-      "live": true,
-      "featured": false
-    },
-    {
       "id": 41,
       "name": "🟢 Golf Network",
       "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/golf-network.png",

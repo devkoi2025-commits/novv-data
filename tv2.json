@@ -491,18 +491,6 @@
       "featured": false
     },
     {
-      "id": 40,
-      "name": "🟢 GAORA Sports",
-      "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/gaora-sports.png",
-      "stream_url": "https://ri.charandom.blog/pxx.php?shk_cid=cs17",
-      "stream_type": "hls",
-      "category_id": 4,
-      "country": "Japan",
-      "description": "GAORA SPORTSは、関西を拠点とするスポーツ専門の有料チャンネルです。関西のスポーツファンに長く親しまれています。\n\n阪神タイガースをはじめとするプロ野球中継のほか、さまざまな競技の試合や関連番組を楽しめます。関西のスポーツを応援する方や野球ファンにおすすめです。\n\n野球以外にもテニスやバスケットボールなどの試合があり、普段見ない競技に親しむ機会になります。\n\n二軍の選手に注目すると、昇格したときの喜びが何倍にもなります。成績を記録しながら応援してみてはいかがでしょう。",
-      "live": true,
-      "featured": false
-    },
-    {
       "id": 41,
       "name": "🟢 Golf Network",
       "logo": "https://raw.githubusercontent.com/devkoi2025-commits/novv-data/main/logos/golf-network.png",
